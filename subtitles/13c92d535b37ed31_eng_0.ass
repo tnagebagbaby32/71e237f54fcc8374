@@ -1,0 +1,472 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.38,0:00:21.24,Default,,0,0,0,,Not a monkey!
+Dialogue: 0,0:00:28.85,0:00:29.36,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:56.22,0:00:57.40,Default,,0,0,0,,Bejappers!
+Dialogue: 0,0:00:58.34,0:01:02.60,Default,,0,0,0,,And so it comes to pass that Dave the\N Barbarian does approach the wisest...
+Dialogue: 0,0:01:02.68,0:01:06.67,Default,,0,0,0,,...in all the kingdom with\Na grave and ponderous question.
+Dialogue: 0,0:01:06.95,0:01:07.95,Default,,0,0,0,,What rhymes with 'cannoli'
+Dialogue: 0,0:01:08.11,0:01:11.28,Default,,0,0,0,,If I'm so wise, how come\NI'm working for a bonehead like you?
+Dialogue: 0,0:01:11.43,0:01:12.44,Default,,0,0,0,,Come on, help me out!
+Dialogue: 0,0:01:12.69,0:01:14.22,Default,,0,0,0,,I'm trying to finish my new musical...
+Dialogue: 0,0:01:14.49,0:01:15.72,Default,,0,0,0,,"Oh, Pastry!"
+Dialogue: 0,0:01:15.79,0:01:18.33,Default,,0,0,0,,It's the touching story\Nof one man's love for baked goods.
+Dialogue: 0,0:01:18.41,0:01:21.15,Default,,0,0,0,,There are words to describe\Nhow stupid that is,
+Dialogue: 0,0:01:21.23,0:01:23.07,Default,,0,0,0,,but if I said 'em I'd get bleeped.
+Dialogue: 0,0:01:23.27,0:01:24.82,Default,,0,0,0,,Please, Uncle Oswidge!
+Dialogue: 0,0:01:24.94,0:01:26.71,Default,,0,0,0,,Don't make me sign any more papers!
+Dialogue: 0,0:01:26.84,0:01:28.23,Default,,0,0,0,,But a princess has to.
+Dialogue: 0,0:01:28.63,0:01:31.48,Default,,0,0,0,,I don't wanna be some\Ndumb ruler who makes dumb laws,
+Dialogue: 0,0:01:31.56,0:01:33.79,Default,,0,0,0,,I just wanna hang\Nout with my dumb friends!
+Dialogue: 0,0:01:34.03,0:01:36.82,Default,,0,0,0,,Candy, Mom and Dad said\Nyou have to rule Udrogoth.
+Dialogue: 0,0:01:37.15,0:01:39.40,Default,,0,0,0,,I know it's hard,\Nbut it's your responsibility.
+Dialogue: 0,0:01:39.54,0:01:40.44,Default,,0,0,0,,Easy for you to say.
+Dialogue: 0,0:01:40.52,0:01:42.33,Default,,0,0,0,,They didn't leave you with this dumb job.
+Dialogue: 0,0:01:42.48,0:01:46.26,Default,,0,0,0,,No, but if they had, I would bear the\Nburden with grace, dignity and style.
+Dialogue: 0,0:01:46.72,0:01:48.93,Default,,0,0,0,,Also, I'd redo the throne\Nroom in a Polynesian motif.
+Dialogue: 0,0:01:49.07,0:01:49.85,Default,,0,0,0,,Fine!
+Dialogue: 0,0:01:50.14,0:01:51.34,Default,,0,0,0,,Hat hair!
+Dialogue: 0,0:01:52.88,0:01:54.04,Default,,0,0,0,,You be ruler for a few days.
+Dialogue: 0,0:01:54.11,0:01:55.89,Default,,0,0,0,,I'm gonna go hang out with my friends!
+Dialogue: 0,0:01:56.03,0:01:58.20,Default,,0,0,0,,Whoa-whoa-whoa, bad time for a vacation!
+Dialogue: 0,0:01:58.34,0:02:00.56,Default,,0,0,0,,I hear Chuckles the Silly\NPiggy is planning to invade!
+Dialogue: 0,0:02:00.68,0:02:01.55,Default,,0,0,0,,That's just a rumor.
+Dialogue: 0,0:02:01.63,0:02:03.26,Default,,0,0,0,,Not really, he sent a letter.
+Dialogue: 0,0:02:03.51,0:02:04.64,Default,,0,0,0,,"Dear Kingdom of Udrogoth.
+Dialogue: 0,0:02:04.79,0:02:06.27,Default,,0,0,0,,I will be invading soon.
+Dialogue: 0,0:02:06.35,0:02:08.63,Default,,0,0,0,,Love, the Dark Lord\NChuckles the Silly Piggy.
+Dialogue: 0,0:02:08.94,0:02:11.12,Default,,0,0,0,,P.S.: I hope you enjoy the fruitcake."
+Dialogue: 0,0:02:11.28,0:02:14.00,Default,,0,0,0,,He sent a fruitcake?\NThe fiend!
+Dialogue: 0,0:02:14.51,0:02:16.49,Default,,0,0,0,,Well, it's King Dave's problem now.
+Dialogue: 0,0:02:17.33,0:02:18.48,Default,,0,0,0,,I'm the King!
+Dialogue: 0,0:02:18.56,0:02:19.35,Default,,0,0,0,,Not quite.
+Dialogue: 0,0:02:20.35,0:02:23.75,Default,,0,0,0,,It ain't official until\Nyou sit on the Enchanted Throne.
+Dialogue: 0,0:02:24.74,0:02:26.43,Default,,0,0,0,,Now it's gonna keep doing that all day!
+Dialogue: 0,0:02:29.50,0:02:30.75,Default,,0,0,0,,Ooh... comfy.
+Dialogue: 0,0:02:30.88,0:02:32.91,Default,,0,0,0,,State your name!
+Dialogue: 0,0:02:32.99,0:02:34.95,Default,,0,0,0,,Aah! Dave.
+Dialogue: 0,0:02:35.03,0:02:38.19,Default,,0,0,0,,All hail the mighty ruler...
+Dialogue: 0,0:02:38.32,0:02:40.32,Default,,0,0,0,,Aah! Dave.
+Dialogue: 0,0:02:40.47,0:02:43.31,Default,,0,0,0,,His word is law!
+Dialogue: 0,0:02:43.71,0:02:46.14,Default,,0,0,0,,Please keep your hands and feet\Ninside the throne room at all times.
+Dialogue: 0,0:02:46.36,0:02:47.53,Default,,0,0,0,,Now you're the King.
+Dialogue: 0,0:02:47.78,0:02:49.48,Default,,0,0,0,,At least until somebody\Nelse sits on the throne.
+Dialogue: 0,0:02:49.55,0:02:52.42,Default,,0,0,0,,So now... I can make laws!
+Dialogue: 0,0:02:52.55,0:02:53.69,Default,,0,0,0,,I'll make the best laws ever...
+Dialogue: 0,0:02:53.77,0:02:56.73,Default,,0,0,0,,and everyone will love me. Yes, love me!
+Dialogue: 0,0:02:56.88,0:02:57.34,Default,,0,0,0,,Uh!
+Dialogue: 0,0:02:57.42,0:03:01.47,Default,,0,0,0,,King Dave hereby proclaims,\Neffective immediately,
+Dialogue: 0,0:03:01.66,0:03:03.21,Default,,0,0,0,,the establishment of...
+Dialogue: 0,0:03:03.34,0:03:05.95,Default,,0,0,0,,Casual Dress Friday!
+Dialogue: 0,0:03:06.13,0:03:08.52,Default,,0,0,0,,Yay! Yahoo!
+Dialogue: 0,0:03:09.73,0:03:10.97,Default,,0,0,0,,Ah, oh... wow.
+Dialogue: 0,0:03:11.05,0:03:12.65,Default,,0,0,0,,That is so much better.
+Dialogue: 0,0:03:12.84,0:03:14.80,Default,,0,0,0,,Next Friday, I'm gonna wear sneakers.
+Dialogue: 0,0:03:14.88,0:03:16.57,Default,,0,0,0,,You see? They love me!
+Dialogue: 0,0:03:16.81,0:03:17.59,Default,,0,0,0,,This is great!
+Dialogue: 0,0:03:17.75,0:03:20.69,Default,,0,0,0,,Yeah, I thought I'd never\Nget a chance to wear this shirt.
+Dialogue: 0,0:03:20.95,0:03:22.94,Default,,0,0,0,,That law is gonna be hard to top.
+Dialogue: 0,0:03:23.02,0:03:23.95,Default,,0,0,0,,What next, what next...
+Dialogue: 0,0:03:24.04,0:03:24.70,Default,,0,0,0,,ooh, I know!
+Dialogue: 0,0:03:26.26,0:03:28.91,Default,,0,0,0,,Henceforth, every Saturday will be...
+Dialogue: 0,0:03:28.99,0:03:30.73,Default,,0,0,0,,Udrogoth Spirit Day!
+Dialogue: 0,0:03:30.94,0:03:33.68,Default,,0,0,0,,All subjects will wear the\Nkingdom's official colors: red...
+Dialogue: 0,0:03:33.76,0:03:35.00,Default,,0,0,0,,...a slightly darker red,
+Dialogue: 0,0:03:35.08,0:03:38.39,Default,,0,0,0,,and another red a lot like the\Nfirst one but more sort of salmoney.
+Dialogue: 0,0:03:38.66,0:03:39.27,Default,,0,0,0,,Did you get all that?
+Dialogue: 0,0:03:39.35,0:03:43.37,Default,,0,0,0,,Hence... forth...
+Dialogue: 0,0:03:43.45,0:03:44.82,Default,,0,0,0,,I'll do it myself.
+Dialogue: 0,0:03:45.47,0:03:50.15,Default,,0,0,0,,...and another red a lot like the first\N one but more sort of salmoney!
+Dialogue: 0,0:03:50.73,0:03:53.10,Default,,0,0,0,,So proclaims King Dave!
+Dialogue: 0,0:03:53.64,0:03:55.86,Default,,0,0,0,,Yay!/Yeah, okay.
+Dialogue: 0,0:03:56.18,0:03:58.96,Default,,0,0,0,,Happy Udrogoth Spirit Day! Hey,
+Dialogue: 0,0:03:59.12,0:04:01.68,Default,,0,0,0,,do you think all this red makes\Nme too easy a target for attackers?
+Dialogue: 0,0:04:03.08,0:04:03.70,Default,,0,0,0,,A little.
+Dialogue: 0,0:04:03.84,0:04:05.17,Default,,0,0,0,,Udrogoth...
+Dialogue: 0,0:04:05.38,0:04:07.43,Default,,0,0,0,,Yahoo. Yahoo.
+Dialogue: 0,0:04:07.51,0:04:09.51,Default,,0,0,0,,I hate your brother's\Nstupid Spirit Day Law.
+Dialogue: 0,0:04:09.66,0:04:11.20,Default,,0,0,0,,Red is so not my color.
+Dialogue: 0,0:04:11.32,0:04:12.95,Default,,0,0,0,,It makes me look slain.
+Dialogue: 0,0:04:13.03,0:04:16.90,Default,,0,0,0,,I don't care what stupid laws he makes\N as long as he's the one making 'em.
+Dialogue: 0,0:04:18.39,0:04:20.46,Default,,0,0,0,,Hey, are you gonna eat your entrails?
+Dialogue: 0,0:04:20.81,0:04:21.73,Default,,0,0,0,,This is great!
+Dialogue: 0,0:04:21.81,0:04:24.24,Default,,0,0,0,,I can do anything I want\Nand make everybody happy!
+Dialogue: 0,0:04:24.43,0:04:25.26,Default,,0,0,0,,Anything!
+Dialogue: 0,0:04:25.34,0:04:25.80,Default,,0,0,0,,Now...
+Dialogue: 0,0:04:25.88,0:04:28.31,Default,,0,0,0,,what other brilliant laws can I pass?
+Dialogue: 0,0:04:28.92,0:04:30.89,Default,,0,0,0,,Ah-ha! You know what's always bugged me?
+Dialogue: 0,0:04:31.15,0:04:32.66,Default,,0,0,0,,I'm allergic to cat fur!
+Dialogue: 0,0:04:32.73,0:04:34.41,Default,,0,0,0,,And I bet a lot of other people are,\Ntoo. Huh?
+Dialogue: 0,0:04:34.57,0:04:36.26,Default,,0,0,0,,So? What can you do about that?
+Dialogue: 0,0:04:36.90,0:04:41.87,Default,,0,0,0,,...and therefore, all subjects must\N immediately shave their cats!
+Dialogue: 0,0:04:42.37,0:04:44.53,Default,,0,0,0,,So proclaims King Dave!
+Dialogue: 0,0:04:48.04,0:04:50.18,Default,,0,0,0,,It was going okay until\NI started shaving his belly.
+Dialogue: 0,0:04:50.32,0:04:52.63,Default,,0,0,0,,Yeah, they look pretty\Ncute 'til they get mad, huh?
+Dialogue: 0,0:04:59.13,0:05:00.03,Default,,0,0,0,,Dave!
+Dialogue: 0,0:05:00.15,0:05:01.78,Default,,0,0,0,,Make it quick, I'm working on my musical.
+Dialogue: 0,0:05:01.90,0:05:04.01,Default,,0,0,0,,You gotta stop passing\Nall these stupid laws!
+Dialogue: 0,0:05:04.09,0:05:07.21,Default,,0,0,0,,Everybody's really mad at you.\NEspecially the cats.
+Dialogue: 0,0:05:09.84,0:05:11.64,Default,,0,0,0,,It says... "meow."
+Dialogue: 0,0:05:11.72,0:05:12.63,Default,,0,0,0,,And they mean it.
+Dialogue: 0,0:05:12.76,0:05:14.96,Default,,0,0,0,,But... I wanted them to love me!
+Dialogue: 0,0:05:15.19,0:05:17.79,Default,,0,0,0,,Now they've turned against\Ntheir great and wonderful King?
+Dialogue: 0,0:05:17.87,0:05:18.79,Default,,0,0,0,,I'll show them!
+Dialogue: 0,0:05:18.87,0:05:19.85,Default,,0,0,0,,Heads will roll!
+Dialogue: 0,0:05:19.99,0:05:22.25,Default,,0,0,0,,Excruciating punishments will be enacted
+Dialogue: 0,0:05:22.57,0:05:23.89,Default,,0,0,0,,wedgies will be given!
+Dialogue: 0,0:05:25.21,0:05:29.05,Default,,0,0,0,,No... a good King battles an unruly\Npopulace with acts of kindness.
+Dialogue: 0,0:05:29.24,0:05:32.13,Default,,0,0,0,,I'll win them over by\Nproviding a little culture!
+Dialogue: 0,0:05:32.21,0:05:34.55,Default,,0,0,0,,I'll make a law requiring\Neveryone in Udrogoth to
+Dialogue: 0,0:05:34.63,0:05:37.84,Default,,0,0,0,,attend the opening of my new musical,\N"Oh, Pastry!"
+Dialogue: 0,0:05:37.95,0:05:41.10,Default,,0,0,0,,I think most people would rather\Nhave the excruciating punishments.
+Dialogue: 0,0:05:41.18,0:05:42.05,Default,,0,0,0,,Silence!
+Dialogue: 0,0:05:42.76,0:05:44.88,Default,,0,0,0,,Ooh, the King wrote a musical!
+Dialogue: 0,0:05:45.06,0:05:46.82,Default,,0,0,0,,That's gotta be a complete...
+Dialogue: 0,0:05:48.07,0:05:49.71,Default,,0,0,0,,... work of genius!
+Dialogue: 0,0:05:49.84,0:05:51.32,Default,,0,0,0,,Every subject must attend?
+Dialogue: 0,0:05:51.60,0:05:54.34,Default,,0,0,0,,But if we go, the kingdom\Nwill be unguarded against invaders.
+Dialogue: 0,0:05:54.48,0:05:55.81,Default,,0,0,0,,Nope. See, it says,
+Dialogue: 0,0:05:55.88,0:05:58.38,Default,,0,0,0,,"All invaders must attend as well."
+Dialogue: 0,0:05:58.60,0:06:00.92,Default,,0,0,0,,Wow, the King thinks of everything.
+Dialogue: 0,0:06:01.04,0:06:03.39,Default,,0,0,0,,But meanwhile, outside Udrogoth...
+Dialogue: 0,0:06:03.78,0:06:07.52,Default,,0,0,0,,...the Dark Lord Chuckles\Nthe Silly Piggy sees his chance.
+Dialogue: 0,0:06:12.21,0:06:14.36,Default,,0,0,0,,It's show time.
+Dialogue: 0,0:06:16.17,0:06:18.24,Default,,0,0,0,,Oh! Ah!
+Dialogue: 0,0:07:05.49,0:07:08.35,Default,,0,0,0,,Anybody home?\N I brought another fruitcake.
+Dialogue: 0,0:07:24.58,0:07:26.62,Default,,0,0,0,,State your name!
+Dialogue: 0,0:07:26.86,0:07:29.91,Default,,0,0,0,,The Dark Lord Chuckles the Silly Piggy!
+Dialogue: 0,0:07:30.06,0:07:31.31,Default,,0,0,0,,Are you kidding me with that?
+Dialogue: 0,0:07:31.39,0:07:32.83,Default,,0,0,0,,No, you stupid chair!
+Dialogue: 0,0:07:32.97,0:07:36.46,Default,,0,0,0,,Now make me King or I'll reupholster\Nyou in a really ugly plaid!
+Dialogue: 0,0:07:37.16,0:07:40.28,Default,,0,0,0,,All hail the mighty ruler...
+Dialogue: 0,0:07:40.44,0:07:43.36,Default,,0,0,0,,... the Dark Lord Chuckles the Silly Piggy!
+Dialogue: 0,0:07:43.44,0:07:45.96,Default,,0,0,0,,His or her word is law.
+Dialogue: 0,0:07:48.29,0:07:49.22,Default,,0,0,0,,His or her?
+Dialogue: 0,0:07:49.45,0:07:50.53,Default,,0,0,0,,What, you can't tell?
+Dialogue: 0,0:07:50.99,0:07:54.16,Default,,0,0,0,,Alas, poor danish, what is thy filling?
+Dialogue: 0,0:07:54.69,0:07:56.20,Default,,0,0,0,,Well, who knows better\Nthan the Danish Prince?
+Dialogue: 0,0:07:56.27,0:07:57.40,Default,,0,0,0,,You're filled with...
+Dialogue: 0,0:08:08.76,0:08:11.10,Default,,0,0,0,,I, the Dark Lord Chuckles the Silly Piggy,
+Dialogue: 0,0:08:11.18,0:08:13.64,Default,,0,0,0,,am seated upon the throne of Udrogoth!
+Dialogue: 0,0:08:13.87,0:08:15.37,Default,,0,0,0,,I am your King now!
+Dialogue: 0,0:08:17.98,0:08:19.53,Default,,0,0,0,,And my first law is...
+Dialogue: 0,0:08:19.70,0:08:21.32,Default,,0,0,0,,no musical theatre.
+Dialogue: 0,0:08:23.22,0:08:24.19,Default,,0,0,0,,We have to stop him!
+Dialogue: 0,0:08:24.31,0:08:25.33,Default,,0,0,0,,Yeah, let's go!
+Dialogue: 0,0:08:25.51,0:08:27.40,Default,,0,0,0,,So far, I like the pig's\Nlaws better than Dave's...
+Dialogue: 0,0:08:27.51,0:08:27.84,Default,,0,0,0,,Huh!
+Dialogue: 0,0:08:29.06,0:08:30.62,Default,,0,0,0,,Fools! You cannot defeat me!
+Dialogue: 0,0:08:30.78,0:08:33.15,Default,,0,0,0,,I am all-powerful!
+Dialogue: 0,0:08:35.58,0:08:36.57,Default,,0,0,0,,You can't stop me!
+Dialogue: 0,0:08:36.69,0:08:38.90,Default,,0,0,0,,Neener, neener, neener. Ruh-ruh-ruh, ruh!
+Dialogue: 0,0:08:39.08,0:08:42.49,Default,,0,0,0,,As the true King of Udrogoth,\NI order you to...
+Dialogue: 0,0:08:42.64,0:08:44.38,Default,,0,0,0,,stop being mean!
+Dialogue: 0,0:08:45.15,0:08:46.12,Default,,0,0,0,,Bejabbers!
+Dialogue: 0,0:08:46.19,0:08:48.79,Default,,0,0,0,,Actually, Chuckles, it seems like\N you're doing a pretty good job.
+Dialogue: 0,0:08:48.87,0:08:49.51,Default,,0,0,0,,Dave!
+Dialogue: 0,0:08:49.59,0:08:52.87,Default,,0,0,0,,With the combined power of\Nthe Throne and the Mystic Amulet of
+Dialogue: 0,0:08:53.00,0:08:55.44,Default,,0,0,0,,Hog-Swineboar, I am invincible!
+Dialogue: 0,0:08:55.52,0:08:56.76,Default,,0,0,0,,Behold!
+Dialogue: 0,0:08:57.67,0:08:59.00,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:09:00.24,0:09:02.20,Default,,0,0,0,,Okay. Time for new laws.
+Dialogue: 0,0:09:02.66,0:09:06.01,Default,,0,0,0,,First, pickled pigs feet\Ndo not belong in jars in delis,
+Dialogue: 0,0:09:06.19,0:09:09.30,Default,,0,0,0,,they belong on pig's ankles!
+Dialogue: 0,0:09:09.43,0:09:10.49,Default,,0,0,0,,You call that a law?
+Dialogue: 0,0:09:10.73,0:09:12.20,Default,,0,0,0,,It beats shaving cats!
+Dialogue: 0,0:09:12.39,0:09:13.31,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:09:13.39,0:09:15.75,Default,,0,0,0,,Even the bad guy's\Nlaws aren't as bad as mine!
+Dialogue: 0,0:09:16.13,0:09:19.60,Default,,0,0,0,,I wanted to make all my subjects\Nhappy and instead, they all hate me.
+Dialogue: 0,0:09:19.80,0:09:22.31,Default,,0,0,0,,Oh, don't beat yourself up, Dave.
+Dialogue: 0,0:09:22.43,0:09:22.90,Default,,0,0,0,,Thanks, Fang, I...
+Dialogue: 0,0:09:22.98,0:09:23.99,Default,,0,0,0,,Let me do it!
+Dialogue: 0,0:09:24.93,0:09:26.35,Default,,0,0,0,,Aah!
+Dialogue: 0,0:09:27.05,0:09:28.06,Default,,0,0,0,,All right, pig-boy!
+Dialogue: 0,0:09:28.19,0:09:30.67,Default,,0,0,0,,I'm here to put an end to your... badness!
+Dialogue: 0,0:09:30.89,0:09:32.61,Default,,0,0,0,,Ooh, one little girl.
+Dialogue: 0,0:09:32.69,0:09:34.36,Default,,0,0,0,,I am so scared!
+Dialogue: 0,0:09:34.43,0:09:36.58,Default,,0,0,0,,Not just one little girl.
+Dialogue: 0,0:09:36.80,0:09:38.97,Default,,0,0,0,,All of Udrogoth!
+Dialogue: 0,0:09:39.12,0:09:42.39,Default,,0,0,0,,We will defend to the death\Nhe who brought us Casual Dress Friday!
+Dialogue: 0,0:09:42.55,0:09:45.43,Default,,0,0,0,,Even if he did make\Nus watch that awful play!
+Dialogue: 0,0:09:45.51,0:09:46.58,Default,,0,0,0,,You know, you don't have to yell like that
+Dialogue: 0,0:09:46.66,0:09:48.00,Default,,0,0,0,,when you're not making proclamations.
+Dialogue: 0,0:09:48.21,0:09:49.54,Default,,0,0,0,,Yell like what?
+Dialogue: 0,0:09:49.79,0:09:52.09,Default,,0,0,0,,They do love me! Yay!
+Dialogue: 0,0:09:52.29,0:09:53.51,Default,,0,0,0,,Udrogothians...
+Dialogue: 0,0:09:53.66,0:09:55.36,Default,,0,0,0,,charge!
+Dialogue: 0,0:10:01.16,0:10:03.20,Default,,0,0,0,,Ah... too many!
+Dialogue: 0,0:10:03.91,0:10:06.28,Default,,0,0,0,,My amulet! No!
+Dialogue: 0,0:10:07.83,0:10:08.62,Default,,0,0,0,,Heh-heh...
+Dialogue: 0,0:10:08.73,0:10:10.97,Default,,0,0,0,,so, did you like the fruitcake?
+Dialogue: 0,0:10:11.26,0:10:12.39,Default,,0,0,0,,Aah!
+Dialogue: 0,0:10:14.20,0:10:15.28,Default,,0,0,0,,So Piggy...
+Dialogue: 0,0:10:15.40,0:10:17.52,Default,,0,0,0,,any last words before we banish you?
+Dialogue: 0,0:10:17.88,0:10:18.48,Default,,0,0,0,,Mm-hmm...
+Dialogue: 0,0:10:18.56,0:10:19.74,Default,,0,0,0,,I'd just like to say that...
+Dialogue: 0,0:10:19.82,0:10:21.89,Default,,0,0,0,,No...
+Dialogue: 0,0:10:22.35,0:10:23.71,Default,,0,0,0,,Yay!
+Dialogue: 0,0:10:23.88,0:10:27.58,Default,,0,0,0,,Loyal subjects, I want to thank you\N for standing by me even though
+Dialogue: 0,0:10:27.66,0:10:29.85,Default,,0,0,0,,I went a little wacky with the laws there.
+Dialogue: 0,0:10:31.77,0:10:33.62,Default,,0,0,0,,And since my musical was interrupted,
+Dialogue: 0,0:10:33.91,0:10:36.19,Default,,0,0,0,,I'd like to perform\Nthe closing number for you!
+Dialogue: 0,0:10:36.31,0:10:38.81,Default,,0,0,0,,Pastry, pastry...
+Dialogue: 0,0:10:38.93,0:10:40.36,Default,,0,0,0,,Aah!
+Dialogue: 0,0:10:42.98,0:10:44.28,Default,,0,0,0,,That seemed a little harsh.
+Dialogue: 0,0:10:48.15,0:10:50.13,Default,,0,0,0,,Wow, that was sure lucky.
+Dialogue: 0,0:10:58.67,0:10:59.33,Default,,0,0,0,,Ow!
+Dialogue: 0,0:11:04.31,0:11:05.25,Default,,0,0,0,,Bejabbers!
+Dialogue: 0,0:11:06.51,0:11:07.77,Default,,0,0,0,,Throughout history,
+Dialogue: 0,0:11:07.85,0:11:10.53,Default,,0,0,0,,there have been many\Ngreat barbarian heroes.
+Dialogue: 0,0:11:10.67,0:11:12.38,Default,,0,0,0,,Grrrr!\NKronkaz the Smasher!
+Dialogue: 0,0:11:15.52,0:11:16.41,Default,,0,0,0,,Aah!
+Dialogue: 0,0:11:16.55,0:11:18.67,Default,,0,0,0,,Mortaad the Ridiculer!\NGrrrr!
+Dialogue: 0,0:11:20.84,0:11:22.52,Default,,0,0,0,,Hey, pizza-face!
+Dialogue: 0,0:11:26.13,0:11:29.68,Default,,0,0,0,,Sheebor the Stomper-On-Things-Until-\NThey're-Squished-Into-Mushy-Paste!
+Dialogue: 0,0:11:30.60,0:11:31.63,Default,,0,0,0,,Are you paste yet?
+Dialogue: 0,0:11:31.79,0:11:33.08,Default,,0,0,0,,Not quite.
+Dialogue: 0,0:11:36.99,0:11:39.44,Default,,0,0,0,,These mighty heroes have\Nbeen honored in the most
+Dialogue: 0,0:11:39.52,0:11:42.18,Default,,0,0,0,,ancient and venerable of all art forms.
+Dialogue: 0,0:11:42.64,0:11:45.10,Default,,0,0,0,,One pack of Famous Barbarian\NTrading Cards, please!
+Dialogue: 0,0:11:45.46,0:11:47.23,Default,,0,0,0,,Or I'll crush you like a grape.
+Dialogue: 0,0:11:48.50,0:11:50.30,Default,,0,0,0,,That'll be three drekels.
+Dialogue: 0,0:11:50.41,0:11:53.03,Default,,0,0,0,,But I'll give you a drekel\Noff for not crushing me.
+Dialogue: 0,0:11:53.35,0:11:54.74,Default,,0,0,0,,Thanks, Mrs. Bogmelon!
+Dialogue: 0,0:11:55.65,0:11:56.65,Default,,0,0,0,,Kronkaz the Smasher...
+Dialogue: 0,0:11:56.79,0:11:58.99,Default,,0,0,0,,junk! Mortaad the Ridiculer... junk!
+Dialogue: 0,0:11:59.19,0:12:01.02,Default,,0,0,0,,Sheebor the blah-blah-blah... junk!
+Dialogue: 0,0:12:02.19,0:12:04.89,Default,,0,0,0,,Strom the Slayer! Yes!
+Dialogue: 0,0:12:07.65,0:12:09.29,Default,,0,0,0,,Now I've got Strom's trading card.
+Dialogue: 0,0:12:09.40,0:12:10.67,Default,,0,0,0,,And action figure and poster.
+Dialogue: 0,0:12:10.78,0:12:11.42,Default,,0,0,0,,And lunch box.
+Dialogue: 0,0:12:11.53,0:12:13.89,Default,,0,0,0,,His board game,\Ncomplete table setting and snow globe.
+Dialogue: 0,0:12:14.02,0:12:14.94,Default,,0,0,0,,His official biography.
+Dialogue: 0,0:12:15.01,0:12:16.23,Default,,0,0,0,,His unofficial biography.
+Dialogue: 0,0:12:16.35,0:12:17.74,Default,,0,0,0,,His officially unofficial biography.
+Dialogue: 0,0:12:17.85,0:12:20.57,Default,,0,0,0,,And his new and improved\Nsuper-deluxe monkey warmer.
+Dialogue: 0,0:12:20.65,0:12:22.26,Default,,0,0,0,,Is it hot in here, or is it me?
+Dialogue: 0,0:12:23.27,0:12:25.20,Default,,0,0,0,,Hands off the Monkey Warmer, man!
+Dialogue: 0,0:12:25.33,0:12:27.51,Default,,0,0,0,,But I want to touch the Monkey.
+Dialogue: 0,0:12:27.70,0:12:29.81,Default,,0,0,0,,Hey! Now,\Nyou can get Strom's autograph, too.
+Dialogue: 0,0:12:29.89,0:12:30.57,Default,,0,0,0,,What?
+Dialogue: 0,0:12:30.70,0:12:31.54,Default,,0,0,0,,He's coming to town today.
+Dialogue: 0,0:12:31.66,0:12:34.07,Default,,0,0,0,,Yeah, right!\N Like, I wouldn't have heard about that.
+Dialogue: 0,0:12:36.70,0:12:39.35,Default,,0,0,0,,Monsters and villains,\Nyou all better fear,
+Dialogue: 0,0:12:39.51,0:12:43.69,Default,,0,0,0,,'cause big Strom the Slayer\Nis finally here! Take it, Mona!
+Dialogue: 0,0:13:04.93,0:13:06.13,Default,,0,0,0,,... here.
+Dialogue: 0,0:13:06.79,0:13:08.49,Default,,0,0,0,,Yeah, yeah, yeah.
+Dialogue: 0,0:13:08.66,0:13:10.51,Default,,0,0,0,,Unh-huh.
+Dialogue: 0,0:13:15.26,0:13:16.18,Default,,0,0,0,,Hey, I bet he'd...
+Dialogue: 0,0:13:16.26,0:13:17.30,Default,,0,0,0,,... sign that trading card if you get...
+Dialogue: 0,0:13:17.38,0:13:18.54,Default,,0,0,0,,... down there...
+Dialogue: 0,0:13:18.84,0:13:19.67,Default,,0,0,0,,...soon.
+Dialogue: 0,0:13:22.36,0:13:24.10,Default,,0,0,0,,Hi. Here to slay the dragon.\N How are you?
+Dialogue: 0,0:13:24.29,0:13:25.69,Default,,0,0,0,,Hi. Here to slay the dragon.
+Dialogue: 0,0:13:25.81,0:13:26.84,Default,,0,0,0,,How are you?
+Dialogue: 0,0:13:27.09,0:13:28.04,Default,,0,0,0,,Hi.\NHere to slay the dragon.
+Dialogue: 0,0:13:28.12,0:13:29.00,Default,,0,0,0,,How you doing?
+Dialogue: 0,0:13:29.08,0:13:31.78,Default,,0,0,0,,Thus, Fang at last\Nhas the opportunity to meet
+Dialogue: 0,0:13:31.91,0:13:34.65,Default,,0,0,0,,the hero who has inspired\Nher over the years.
+Dialogue: 0,0:13:34.92,0:13:36.99,Default,,0,0,0,,An opportunity she completely and utterly...
+Dialogue: 0,0:13:37.07,0:13:38.62,Default,,0,0,0,,Hi. Here to slay the dragon.
+Dialogue: 0,0:13:38.99,0:13:40.06,Default,,0,0,0,,... blows.
+Dialogue: 0,0:13:40.23,0:13:41.46,Default,,0,0,0,,Hi. Here to slay the dragon. How...
+Dialogue: 0,0:13:41.59,0:13:44.35,Default,,0,0,0,,Uh, Strom,\Nnobody here's heard of a dragon.
+Dialogue: 0,0:13:44.42,0:13:46.93,Default,,0,0,0,,What? I'm here to\Nslay the dragon, people!
+Dialogue: 0,0:13:48.18,0:13:50.20,Default,,0,0,0,,You know, big scaly monster?
+Dialogue: 0,0:13:50.35,0:13:51.85,Default,,0,0,0,,Fangs? Wings?
+Dialogue: 0,0:13:52.08,0:13:53.65,Default,,0,0,0,,Been terrorizing you for years?
+Dialogue: 0,0:13:53.82,0:13:55.22,Default,,0,0,0,,Do we have one of those?
+Dialogue: 0,0:13:55.30,0:13:56.54,Default,,0,0,0,,We got a giant troll!
+Dialogue: 0,0:13:56.70,0:13:58.10,Default,,0,0,0,,Why don't ya slay him?
+Dialogue: 0,0:13:58.62,0:14:00.31,Default,,0,0,0,,Excuse me, uh, can I get past?\NPardon me. Pard...
+Dialogue: 0,0:14:00.39,0:14:01.51,Default,,0,0,0,,uh, excuse me.\NAh!
+Dialogue: 0,0:14:01.59,0:14:02.48,Default,,0,0,0,,Oops, sorry. My bad.
+Dialogue: 0,0:14:02.66,0:14:04.37,Default,,0,0,0,,This is the "Slay the Dragon" tour!
+Dialogue: 0,0:14:04.50,0:14:05.71,Default,,0,0,0,,I'm not doing trolls this year!
+Dialogue: 0,0:14:05.87,0:14:06.74,Default,,0,0,0,,Maybe next year.
+Dialogue: 0,0:14:06.95,0:14:07.81,Default,,0,0,0,,The point is....
+Dialogue: 0,0:14:07.95,0:14:09.37,Default,,0,0,0,,I need a dragon to slay!
+Dialogue: 0,0:14:09.48,0:14:12.11,Default,,0,0,0,,Doesn't Dave have a pet dragon?
+Dialogue: 0,0:14:12.25,0:14:13.36,Default,,0,0,0,,Is it a gigantic vicious beast?
+Dialogue: 0,0:14:13.50,0:14:17.35,Default,,0,0,0,,Eh, it's more of a dumb\Nlittle flying potato, something.
+Dialogue: 0,0:14:17.47,0:14:20.02,Default,,0,0,0,,Close enough!\N I shall slay it by the setting sun!
+Dialogue: 0,0:14:20.16,0:14:22.91,Default,,0,0,0,,Now, who wants a tee shirt?\NThey're absolutely free!
+Dialogue: 0,0:14:23.45,0:14:24.98,Default,,0,0,0,,Plus a small service\Ncharge of fifty drekels.
+Dialogue: 0,0:14:25.21,0:14:25.71,Default,,0,0,0,,Oh yeah. /Oh./Oh yeah.
+Dialogue: 0,0:14:25.80,0:14:27.10,Default,,0,0,0,,Can I get two?\NCan I get two?
+Dialogue: 0,0:14:27.17,0:14:28.28,Default,,0,0,0,,I don't believe it!
+Dialogue: 0,0:14:28.43,0:14:29.68,Default,,0,0,0,,That Strom wants to slay Faffy?
+Dialogue: 0,0:14:29.83,0:14:31.83,Default,,0,0,0,,That he can give away tee shirts for free!
+Dialogue: 0,0:14:32.05,0:14:33.74,Default,,0,0,0,,It's not cost effective!
+Dialogue: 0,0:14:34.60,0:14:36.24,Default,,0,0,0,,The thing is, Faffy, uh...
+Dialogue: 0,0:14:36.40,0:14:40.05,Default,,0,0,0,,... this Strom guy is huge and\Nmighty and stuff and he wants to,
+Dialogue: 0,0:14:40.34,0:14:41.78,Default,,0,0,0,,you know, slay you.
+Dialogue: 0,0:14:42.01,0:14:43.63,Default,,0,0,0,,Ooh!\NBut don't panic, we're gonna help!
+Dialogue: 0,0:14:43.81,0:14:45.02,Default,,0,0,0,,Right, Fang?
+Dialogue: 0,0:14:45.51,0:14:48.52,Default,,0,0,0,,And so, our heroes set out to save Faffy.
+Dialogue: 0,0:14:51.14,0:14:54.23,Default,,0,0,0,,Dave's plan is to teach\NFaffy the art of disguise.
+Dialogue: 0,0:14:57.92,0:15:00.67,Default,,0,0,0,,You're gonna have to give\Nup this 'breathing' nonsense.
+Dialogue: 0,0:15:00.83,0:15:03.84,Default,,0,0,0,,Candy's plan is to teach\Nhim the ancient martial art of...
+Dialogue: 0,0:15:04.01,0:15:05.19,Default,,0,0,0,,Tae Kwan Don't.
+Dialogue: 0,0:15:05.33,0:15:07.09,Default,,0,0,0,,It's not as good for\Nfighting as Tae Kwan Do,
+Dialogue: 0,0:15:07.17,0:15:09.00,Default,,0,0,0,,but it's great for firming the buttocks.
+Dialogue: 0,0:15:09.13,0:15:10.17,Default,,0,0,0,,Begin.
+Dialogue: 0,0:15:10.25,0:15:13.45,Default,,0,0,0,,Hi-yah! Hi-yah! Hi-yah!\N Hi-yah! Hi-yah!
+Dialogue: 0,0:15:13.54,0:15:15.90,Default,,0,0,0,,Yah! Hi-yah!
+Dialogue: 0,0:15:16.21,0:15:17.41,Default,,0,0,0,,Hi... yah!
+Dialogue: 0,0:15:17.68,0:15:18.86,Default,,0,0,0,,Ah... oof!
+Dialogue: 0,0:15:30.68,0:15:32.97,Default,,0,0,0,,Oswidge's plan is to use magic.
+Dialogue: 0,0:15:33.12,0:15:35.01,Default,,0,0,0,,Sadly, it is his magic.
+Dialogue: 0,0:15:35.21,0:15:37.11,Default,,0,0,0,,So Strom wants a big dragon, huh?
+Dialogue: 0,0:15:37.32,0:15:39.20,Default,,0,0,0,,I'll give him a big dragon!
+Dialogue: 0,0:15:39.44,0:15:40.77,Default,,0,0,0,,Ock-woo-dray!
+Dialogue: 0,0:15:44.22,0:15:46.03,Default,,0,0,0,,Ah... pierce-uh-mill!
+Dialogue: 0,0:15:49.46,0:15:52.16,Default,,0,0,0,,Uhh... flock-in-gick-in!
+Dialogue: 0,0:15:54.78,0:15:57.85,Default,,0,0,0,,Ooh... I did not need to see that.
+Dialogue: 0,0:15:59.12,0:16:03.55,Default,,0,0,0,,Even Fang tries to help protect the poor\N dragon from her Famous Barbarian Hero.
+Dialogue: 0,0:16:03.80,0:16:06.93,Default,,0,0,0,,Strom the Slayer has slain gryphons\N and basilisks and manticores.
+Dialogue: 0,0:16:07.09,0:16:09.70,Default,,0,0,0,,He's slain so much stuff\Nit's amazing anything's still alive!
+Dialogue: 0,0:16:09.87,0:16:12.21,Default,,0,0,0,,He is exactly what\NI wanna be when I grow up!
+Dialogue: 0,0:16:12.29,0:16:14.93,Default,,0,0,0,,And I am not gonna have\Nmy hero come to my house
+Dialogue: 0,0:16:15.07,0:16:17.04,Default,,0,0,0,,and see what a wimp my dragon is!
+Dialogue: 0,0:16:17.20,0:16:19.03,Default,,0,0,0,,So hide!
+Dialogue: 0,0:16:19.11,0:16:21.66,Default,,0,0,0,,Fang's suggestion is of\Ncourse the most sensible one.
+Dialogue: 0,0:16:21.79,0:16:25.87,Default,,0,0,0,,And where better to\Nhide than in plain sight?
+Dialogue: 0,0:16:26.32,0:16:27.66,Default,,0,0,0,,Doin' okay up there, Faff?
+Dialogue: 0,0:16:29.19,0:16:30.70,Default,,0,0,0,,I'm gonna take that as a 'yes.'
+Dialogue: 0,0:16:32.52,0:16:33.29,Default,,0,0,0,,Strom's here!
+Dialogue: 0,0:16:33.37,0:16:34.48,Default,,0,0,0,,I need my trading card!
+Dialogue: 0,0:16:34.65,0:16:37.13,Default,,0,0,0,,I'm gonna get his autograph\Nfor sure this time!
+Dialogue: 0,0:16:37.36,0:16:38.62,Default,,0,0,0,,Okay... ready.
+Dialogue: 0,0:16:38.70,0:16:40.21,Default,,0,0,0,,So, there's eight or ten girls back home
+Dialogue: 0,0:16:40.34,0:16:42.10,Default,,0,0,0,,and maybe twenty or thirty on the road.
+Dialogue: 0,0:16:42.23,0:16:43.79,Default,,0,0,0,,So you're saying you're single?
+Dialogue: 0,0:16:43.98,0:16:45.46,Default,,0,0,0,,Mister The Slayer.
+Dialogue: 0,0:16:45.53,0:16:47.56,Default,,0,0,0,,Please, call me 'Strom'.
+Dialogue: 0,0:16:47.65,0:16:49.46,Default,,0,0,0,,Uh... your book seems to be smoking.
+Dialogue: 0,0:16:49.54,0:16:53.38,Default,,0,0,0,,Yes, yes, it's a filthy habit,\Nbut I can't get it to stop.
+Dialogue: 0,0:16:54.38,0:16:56.43,Default,,0,0,0,,I understand you've\Ncome to slay the dragon?
+Dialogue: 0,0:16:56.58,0:16:57.56,Default,,0,0,0,,Yes.
+Dialogue: 0,0:16:57.75,0:16:59.76,Default,,0,0,0,,I'm afraid... I've already slain him.
+Dialogue: 0,0:16:59.96,0:17:01.13,Default,,0,0,0,,Oh, darn the luck!
+Dialogue: 0,0:17:01.28,0:17:03.25,Default,,0,0,0,,M... M... M... M... Mister Strom...
+Dialogue: 0,0:17:03.33,0:17:04.44,Default,,0,0,0,,Pathetic little specimen, isn't it?
+Dialogue: 0,0:17:05.52,0:17:07.02,Default,,0,0,0,,Who you calling pathetic?
+Dialogue: 0,0:17:08.33,0:17:11.71,Default,,0,0,0,,I meant the dragon,\Nnot you, little, uh... little, uh...
+Dialogue: 0,0:17:12.23,0:17:12.84,Default,,0,0,0,,... human?
+Dialogue: 0,0:17:13.02,0:17:15.53,Default,,0,0,0,,He guessed my species!
+Dialogue: 0,0:17:17.51,0:17:19.69,Default,,0,0,0,,Huh.... Huh... mrrff...\Nmmrrff... mmrrff... hah.
+Dialogue: 0,0:17:19.88,0:17:23.41,Default,,0,0,0,,Are you positive he's slain?\NCompletely, I mean?
+Dialogue: 0,0:17:24.00,0:17:26.64,Default,,0,0,0,,Bah... bah... bah...
+Dialogue: 0,0:17:26.94,0:17:29.68,Default,,0,0,0,,Why, I've never seen a\Nless-slain dragon in all my life!
+Dialogue: 0,0:17:29.76,0:17:31.77,Default,,0,0,0,,But that's easily taken care of.
+Dialogue: 0,0:17:35.04,0:17:37.98,Default,,0,0,0,,Ooh... the legendary Golden Tri-Axe!
+Dialogue: 0,0:17:38.51,0:17:39.90,Default,,0,0,0,,And here comes his famous battle-cry.
+Dialogue: 0,0:17:39.98,0:17:42.00,Default,,0,0,0,,Kalim-kalee!
+Dialogue: 0,0:17:42.29,0:17:43.95,Default,,0,0,0,,Okay, the battle-cry isn't all that great.
+Dialogue: 0,0:17:44.02,0:17:46.98,Default,,0,0,0,,But the axe is cool!
+Dialogue: 0,0:17:51.13,0:17:52.48,Default,,0,0,0,,Stop!
+Dialogue: 0,0:17:52.63,0:17:53.61,Default,,0,0,0,,I beg your pardon?
+Dialogue: 0,0:17:53.89,0:17:54.80,Default,,0,0,0,,This is so great!
+Dialogue: 0,0:17:54.97,0:17:57.19,Default,,0,0,0,,My own brother is gonna fight my hero!
+Dialogue: 0,0:17:57.27,0:17:58.11,Default,,0,0,0,,Well, I--
+Dialogue: 0,0:17:58.27,0:18:01.00,Default,,0,0,0,,My hero, who's never been defeated\N in battle and who's ...
+Dialogue: 0,0:18:01.07,0:18:03.57,Default,,0,0,0,,...for sure gonna chop\Nhim up into little pieces!
+Dialogue: 0,0:18:03.71,0:18:04.15,Default,,0,0,0,,Eep!
+Dialogue: 0,0:18:04.23,0:18:07.54,Default,,0,0,0,,No one stops Strom\Nthe Slayer from slaying!
+Dialogue: 0,0:18:07.72,0:18:09.79,Default,,0,0,0,,But... but Faffy's a pet dragon.
+Dialogue: 0,0:18:09.87,0:18:10.27,Default,,0,0,0,,Fine.
+Dialogue: 0,0:18:10.40,0:18:11.61,Default,,0,0,0,,I'll slay you...
+Dialogue: 0,0:18:11.75,0:18:12.40,Default,,0,0,0,,... then your dragon.
+Dialogue: 0,0:18:12.52,0:18:14.40,Default,,0,0,0,,Kalim-kalee!
+Dialogue: 0,0:18:17.04,0:18:19.04,Default,,0,0,0,,Now, draw your sword, villain!
+Dialogue: 0,0:18:19.12,0:18:21.03,Default,,0,0,0,,Don't worry, you can take this guy.
+Dialogue: 0,0:18:21.11,0:18:21.56,Default,,0,0,0,,Really?
+Dialogue: 0,0:18:21.64,0:18:23.70,Default,,0,0,0,,Of course not, don't be stupid!
+Dialogue: 0,0:18:24.01,0:18:25.44,Default,,0,0,0,,Kalim-kalee!
+Dialogue: 0,0:18:25.57,0:18:28.69,Default,,0,0,0,,Ah... can we discuss this? Aah!
+Dialogue: 0,0:18:28.89,0:18:31.00,Default,,0,0,0,,We're both reasonable people! Aah!
+Dialogue: 0,0:18:31.16,0:18:34.18,Default,,0,0,0,,I'm highly allergic to being\Nchopped up! Aah!
+Dialogue: 0,0:18:34.30,0:18:34.96,Default,,0,0,0,,What's going on?!
+Dialogue: 0,0:18:35.51,0:18:37.54,Default,,0,0,0,,The usual. Someone's trying to off Dave.
+Dialogue: 0,0:18:38.99,0:18:40.11,Default,,0,0,0,,I'll put a stop to that!
+Dialogue: 0,0:18:40.34,0:18:41.87,Default,,0,0,0,,Klem-throp-yoo-la!
+Dialogue: 0,0:18:46.74,0:18:50.11,Default,,0,0,0,,Do you have any idea what\Nthis is gonna cost me in shoes?
+Dialogue: 0,0:18:50.67,0:18:52.47,Default,,0,0,0,,Could we move to another\Npart of the castle?
+Dialogue: 0,0:18:52.71,0:18:53.97,Default,,0,0,0,,I'm running out of things to hide behind.
+Dialogue: 0,0:18:54.05,0:18:55.68,Default,,0,0,0,,Kalim-kalee!
+Dialogue: 0,0:18:55.76,0:18:57.06,Default,,0,0,0,,Aah!
+Dialogue: 0,0:18:59.50,0:19:02.23,Default,,0,0,0,,Hold it! Nobody touches my official...
+Dialogue: 0,0:19:02.38,0:19:03.90,Default,,0,0,0,,... Strom the Slayer Monkey Warmer!
+Dialogue: 0,0:19:03.97,0:19:05.64,Default,,0,0,0,,Not even Strom the Slayer!
+Dialogue: 0,0:19:05.72,0:19:06.58,Default,,0,0,0,,Oh, yeah?
+Dialogue: 0,0:19:06.73,0:19:07.82,Default,,0,0,0,,And what if I do, huh?
+Dialogue: 0,0:19:07.90,0:19:08.67,Default,,0,0,0,,What are you gonna do?
+Dialogue: 0,0:19:08.75,0:19:09.67,Default,,0,0,0,,You gonna stop me?
+Dialogue: 0,0:19:09.74,0:19:10.59,Default,,0,0,0,,Huh? Huh?
+Dialogue: 0,0:19:10.76,0:19:12.68,Default,,0,0,0,,Touch - touch - touch!
+Dialogue: 0,0:19:12.85,0:19:14.98,Default,,0,0,0,,Touch - touch - touch!
+Dialogue: 0,0:19:15.12,0:19:16.98,Default,,0,0,0,,Touch - touch!
+Dialogue: 0,0:19:17.18,0:19:19.03,Default,,0,0,0,,This, at last, is too much.
+Dialogue: 0,0:19:19.29,0:19:23.92,Default,,0,0,0,,Not even one's hero can be allowed\N to sully one's prized possession.
+Dialogue: 0,0:19:25.69,0:19:26.74,Default,,0,0,0,,That does it!
+Dialogue: 0,0:19:26.82,0:19:29.30,Default,,0,0,0,,Let's see...\Nheight, weight, favorite color...
+Dialogue: 0,0:19:29.44,0:19:30.42,Default,,0,0,0,,turn-offs, ah-ha...
+Dialogue: 0,0:19:30.62,0:19:32.07,Default,,0,0,0,,weaknesses!
+Dialogue: 0,0:19:32.24,0:19:33.50,Default,,0,0,0,,Touch. Touch.
+Dialogue: 0,0:19:33.65,0:19:35.34,Default,,0,0,0,,Aren't you gonna slay me anymore?
+Dialogue: 0,0:19:35.42,0:19:37.02,Default,,0,0,0,,Obviously you've never touched a Monkey.
+Dialogue: 0,0:19:37.21,0:19:38.42,Default,,0,0,0,,It's kind of addicting.
+Dialogue: 0,0:19:41.06,0:19:42.68,Default,,0,0,0,,All right, Strom!
+Dialogue: 0,0:19:42.76,0:19:44.70,Default,,0,0,0,,I challenge you to battle!
+Dialogue: 0,0:19:44.77,0:19:47.03,Default,,0,0,0,,You? But you're just a little...
+Dialogue: 0,0:19:47.57,0:19:48.12,Default,,0,0,0,,person?
+Dialogue: 0,0:19:48.20,0:19:51.44,Default,,0,0,0,,I may be little,\Nbut I'm not as little as...
+Dialogue: 0,0:19:51.68,0:19:53.35,Default,,0,0,0,,...your furry friend!
+Dialogue: 0,0:19:53.43,0:19:55.19,Default,,0,0,0,,Aah! Mister Squidgy!
+Dialogue: 0,0:19:55.32,0:19:57.34,Default,,0,0,0,,Surrender or the bunny gets it!
+Dialogue: 0,0:19:57.59,0:19:58.29,Default,,0,0,0,,No, no, no, no!
+Dialogue: 0,0:19:58.41,0:19:59.45,Default,,0,0,0,,No, don't hurt Mister Squidgy!
+Dialogue: 0,0:19:59.54,0:20:01.17,Default,,0,0,0,,Promise not to touch my Monkey Warmer?
+Dialogue: 0,0:20:01.30,0:20:01.72,Default,,0,0,0,,Promise!
+Dialogue: 0,0:20:01.80,0:20:03.17,Default,,0,0,0,,Or slay Dave or Faffy?
+Dialogue: 0,0:20:03.25,0:20:03.89,Default,,0,0,0,,Promise!
+Dialogue: 0,0:20:04.01,0:20:06.49,Default,,0,0,0,,Just give me back my bestest little pal!
+Dialogue: 0,0:20:07.39,0:20:09.38,Default,,0,0,0,,Mister Squidgy! Are you okay?
+Dialogue: 0,0:20:09.46,0:20:10.93,Default,,0,0,0,,Are you okayzy wayzy?
+Dialogue: 0,0:20:11.01,0:20:14.12,Default,,0,0,0,,Having lost all respect\Nfor her lifelong hero,
+Dialogue: 0,0:20:14.32,0:20:16.51,Default,,0,0,0,,Fang is finally able to ask...
+Dialogue: 0,0:20:16.98,0:20:18.41,Default,,0,0,0,,Can I have your autograph?
+Dialogue: 0,0:20:21.25,0:20:23.25,Default,,0,0,0,,Fang, your resourcefulness is...
+Dialogue: 0,0:20:23.32,0:20:24.70,Default,,0,0,0,,... impressive for one so small.
+Dialogue: 0,0:20:25.14,0:20:28.08,Default,,0,0,0,,Fare thee well, warriors of Udrogoth!\NFare thee...
+Dialogue: 0,0:20:28.20,0:20:28.85,Default,,0,0,0,,whoo, ahh....
+Dialogue: 0,0:20:28.93,0:20:33.09,Default,,0,0,0,,And thus did Fang learn that\Neven the greatest hero can be a...
+Dialogue: 0,0:20:33.17,0:20:33.94,Default,,0,0,0,,Wienie.
+Dialogue: 0,0:20:34.87,0:20:37.39,Default,,0,0,0,,Hai-yah!\NHai-yah!
+Dialogue: 0,0:20:37.69,0:20:38.27,Default,,0,0,0,,Dave!
+Dialogue: 0,0:20:38.43,0:20:40.25,Default,,0,0,0,,I just found out Strom\Nmade them add a new trading
+Dialogue: 0,0:20:40.33,0:20:42.25,Default,,0,0,0,,card to the Famous Barbarians collection!
+Dialogue: 0,0:20:42.39,0:20:43.06,Default,,0,0,0,,Maybe it's me!
+Dialogue: 0,0:20:43.14,0:20:44.99,Default,,0,0,0,,It could be me!\NDo you think it's me?
+Dialogue: 0,0:20:45.11,0:20:46.53,Default,,0,0,0,,Kronkaz the Smasher... junk!
+Dialogue: 0,0:20:46.68,0:20:48.14,Default,,0,0,0,,Mortaad the Ridiculer... junk!
+Dialogue: 0,0:20:48.28,0:20:49.41,Default,,0,0,0,,Strom the Slayer... junk!
+Dialogue: 0,0:20:49.53,0:20:50.52,Default,,0,0,0,,Ah-ha!
+Dialogue: 0,0:20:50.66,0:20:52.24,Default,,0,0,0,,It's... it's...
+Dialogue: 0,0:20:53.09,0:20:54.18,Default,,0,0,0,,... you!
+Dialogue: 0,0:20:54.74,0:20:55.75,Default,,0,0,0,,"Dave, the Hider... "
+Dialogue: 0,0:20:55.83,0:20:58.79,Default,,0,0,0,,"...Behind Things." Oh, that's\Nnot a very flattering picture...
+Dialogue: 0,0:20:58.90,0:20:59.44,Default,,0,0,0,,... at all.
+Dialogue: 0,0:20:59.56,0:21:01.40,Default,,0,0,0,,You got nothing to complain about.
